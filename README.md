@@ -2,7 +2,7 @@
 
 ## A Systematic Evidence Map and Quantitative Database of PFAS Toxicokinetics Using Large Language Models
 
-Chen Q, Wu PY, Kamineni VN, Zhang Z, Merugu S, Thomas GM, Lin Z. (2027). A systemic evidence map and quantitative database of PFAS toxicokinetics using large language models. Under review.
+Chen Q, Wu PY, Kamineni VN, Zhang Z, Merugu S, Thomas GM, Lin Z. (2026). A systematic evidence map and quantitative database of PFAS toxicokinetics using large language models. Under review.
 
 ## Overview
 
@@ -11,6 +11,8 @@ This repository contains the code used to develop and characterize a toxicokinet
 The literature inventory included 662 publications covering 149 PFAS. A total of 345 publications contributed 20,286 concentration records and 3,584 TK parameter records for 58 PFAS to the primary analyses.
 
 ## Repository Contents
+
+- [`PFAS_LLM_GitHub_clean.ipynb`](PFAS_LLM_GitHub_clean.ipynb) – Reference code for LLM-assisted screening and extraction of study characteristics in the initial search.
 
 ### Quantitative TK Analysis
 

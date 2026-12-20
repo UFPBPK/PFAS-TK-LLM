@@ -1,0 +1,71 @@
+{
+  "Humans": [
+    "Human",
+    "man",
+    "woman",
+    "infants", 
+    "children",
+    "adolescents", 
+    "adults", 
+    "elderly", 
+    "very elderly", 
+    "U.S. women", 
+    "Family members", 
+    "Pregnant women", 
+    "toddlers"
+  ],
+  "Livestock": [
+    "Cow",
+    "Cattle",
+    "Pig",
+    "Swine",
+    "Sheep",
+    "Goat",
+    "Horse",
+    "Chicken",
+    "Duck",
+    "Turkey"
+  ],
+  "Pets": [
+    "Dog",
+    "Cat",
+    "Rabbit"
+  ],
+  "Aquatic Species": [
+    "Zebrafish",
+    "Medaka",
+    "Fathead minnow",
+    "Carp",
+    "Trout",
+    "Tilapia",
+    "Salmon",
+    "Dolphin",
+    "Fish",
+    "crab",
+    "Whale",
+    "Dolphin",
+    "Shrimp"
+  ],
+  "Experimental Animals": [
+    "Mouse",
+    "Mice",
+    "Rat",
+    "Guinea pig",
+    "Hamster",
+    "Monkey",
+    "Non-human primate"
+  ],
+  "Wildlife": [
+    "Deer",
+    "Bear",
+    "Wolf",
+    "Fox",
+    "Otter",
+    "Eagle",
+    "Seagull",
+    "Frog",
+    "Turtle",
+    "Snake",
+    "Tigers"
+  ]
+}

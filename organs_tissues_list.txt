@@ -1,0 +1,82 @@
+{
+  "Major Organs": [
+    "Liver",
+    "Kidney",
+    "Heart",
+    "Lung",
+    "Spleen",
+    "Pancreas",
+    "Brain"
+  ],
+  "Reproductive Organs": [
+    "Testis",
+    "Ovary",
+    "Uterus",
+    "Placenta",
+    "Prostate",
+    "Mammary gland",
+    "Eggs",
+    "Embryo",
+    "Yolk sac",
+    "Gonads"
+  ],
+  "Digestive System": [
+    "Stomach",
+    "Intestine",
+    "Colon",
+    "Small intestine",
+    "Large intestine",
+    "Crop",
+    "Gizzard"
+  ],
+  "Immune System": [
+    "Thymus",
+    "Bone marrow",
+    "Lymph nodes",
+    "Spleen",
+    "Bursa of Fabricius"
+  ],
+  "Blood and Circulation": [
+    "Blood",
+    "Plasma",
+    "Serum",
+    "Vasculature",
+    "Hemolymph"
+  ],
+  "Respiratory System": [
+    "Nasal cavity",
+    "Trachea",
+    "Bronchi",
+    "Air sacs",
+    "Gills"
+  ],
+  "Other Tissues": [
+    "Skin",
+    "Muscle",
+    "Adipose tissue",
+    "Bone",
+    "Cartilage",
+    "Scales",
+    "Feathers",
+    "Fur"
+  ],
+  "Common Test Matrices": [
+    "Urine",
+    "Feces",
+    "Saliva",
+    "Hair",
+    "Nails",
+    "Breast milk",
+    "Bile"
+  ],
+  "Ecotoxicology / Wildlife Specific": [
+    "Whole body homogenate",
+    "Gill filaments",
+    "Fish liver",
+    "Fish muscle",
+    "Shell",
+    "Cloaca",
+    "Crop milk"
+  ]
+}
+
